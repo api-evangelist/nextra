@@ -138,16 +138,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 21.4** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 20.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 17.9 |
+| Contract quality | 21.3 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
 **Agent readiness 0.6** — human-only
 
@@ -172,8 +172,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nextra/](https://apis.io/providers/nextra/).
 
